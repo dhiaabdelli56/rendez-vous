@@ -1,0 +1,121 @@
+23-Apr-2026 23:01:38.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/9.0.71
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Jan 9 2023 22:33:01 UTC
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               9.0.71.0
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Windows 10
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       10.0
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        C:\Program Files\Java\jdk-24
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      24.0.1+9-30
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    C:\Users\DEYA\Desktop\pfe\src\main\webapp
+23-Apr-2026 23:01:38.504 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    C:\Users\DEYA\Desktop\apache-tomcat-9.0.71
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=C:\Users\DEYA\Desktop\apache-tomcat-9.0.71
+23-Apr-2026 23:01:38.510 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=C:\Users\DEYA\Desktop\pfe\src\main\webapp
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=C:\Users\DEYA\Desktop\pfe\src\main\webapp\temp
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\logging.properties
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\lib\idea_rt.jar=58089
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dfile.encoding=UTF-8
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dsun.stdout.encoding=UTF-8
+23-Apr-2026 23:01:38.511 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dsun.stderr.encoding=UTF-8
+23-Apr-2026 23:01:38.514 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Chargement de la librairie Apache Tomcat Native [1.2.35] en utilisant APR version [1.7.0]
+23-Apr-2026 23:01:38.514 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Fonctionnalités d'APR : IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true]
+23-Apr-2026 23:01:38.514 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Configuration de APR/OpenSSL : useAprConnector [false], useOpenSSL [true]
+23-Apr-2026 23:01:38.519 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL a été initialisé avec succès [OpenSSL 1.1.1q  5 Jul 2022]
+23-Apr-2026 23:01:38.748 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+23-Apr-2026 23:01:38.758 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Echec d'initialisation du composant [Connector[HTTP/1.1-8080]]
+	org.apache.catalina.LifecycleException: L'initialisation du gestionnaire de protocole a échoué
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1050)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:554)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:1045)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:724)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:746)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:307)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:477)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:511)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:335)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:297)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:275)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:230)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1227)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1240)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:604)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:76)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1047)
+		... 11 more
+23-Apr-2026 23:01:38.759 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [411] millisecondes
+23-Apr-2026 23:01:38.816 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+23-Apr-2026 23:01:38.816 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/9.0.71]
+23-Apr-2026 23:01:38.828 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Déploiement du descripteur de configuration [C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\Catalina\localhost\MedicalApp.xml]
+23-Apr-2026 23:01:39.975 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+23-Apr-2026 23:01:40.032 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Le traitement du descripteur de déploiement [C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\Catalina\localhost\MedicalApp.xml] a pris [1 202] ms
+23-Apr-2026 23:01:40.035 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1273] millisecondes
+23-Apr-2026 23:01:40.039 SEVERE [main] org.apache.catalina.core.StandardServer.await Impossible de créer le sokcet d'arrêt du serveur à l'adresse [localhost] et au port [8005] (port de base [8005] et offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:511)
+		at java.base/sun.nio.ch.Net.bind(Net.java:500)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:630)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:326)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:222)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:580)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:864)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:810)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:347)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:478)
+23-Apr-2026 23:01:40.040 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+23-Apr-2026 23:01:40.040 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+23-Apr-2026 23:01:40.045 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+23-Apr-2026 23:01:40.045 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+23-Apr-2026 23:10:46.103 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/9.0.71
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Jan 9 2023 22:33:01 UTC
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               9.0.71.0
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Windows 10
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       10.0
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        C:\Program Files\Java\jdk-24
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      24.0.1+9-30
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    C:\Users\DEYA\Desktop\pfe\src\main\webapp
+23-Apr-2026 23:10:46.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    C:\Users\DEYA\Desktop\apache-tomcat-9.0.71
+23-Apr-2026 23:10:46.110 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+23-Apr-2026 23:10:46.110 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+23-Apr-2026 23:10:46.110 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+23-Apr-2026 23:10:46.110 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+23-Apr-2026 23:10:46.110 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=C:\Users\DEYA\Desktop\apache-tomcat-9.0.71
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=C:\Users\DEYA\Desktop\pfe\src\main\webapp
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=C:\Users\DEYA\Desktop\pfe\src\main\webapp\temp
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\logging.properties
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.2\lib\idea_rt.jar=60493
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dfile.encoding=UTF-8
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dsun.stdout.encoding=UTF-8
+23-Apr-2026 23:10:46.111 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dsun.stderr.encoding=UTF-8
+23-Apr-2026 23:10:46.114 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Chargement de la librairie Apache Tomcat Native [1.2.35] en utilisant APR version [1.7.0]
+23-Apr-2026 23:10:46.114 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Fonctionnalités d'APR : IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true]
+23-Apr-2026 23:10:46.114 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Configuration de APR/OpenSSL : useAprConnector [false], useOpenSSL [true]
+23-Apr-2026 23:10:46.120 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL a été initialisé avec succès [OpenSSL 1.1.1q  5 Jul 2022]
+23-Apr-2026 23:10:46.325 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+23-Apr-2026 23:10:46.336 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [376] millisecondes
+23-Apr-2026 23:10:46.374 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+23-Apr-2026 23:10:46.374 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/9.0.71]
+23-Apr-2026 23:10:46.381 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Déploiement du descripteur de configuration [C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\Catalina\localhost\MedicalApp.xml]
+23-Apr-2026 23:10:47.572 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+23-Apr-2026 23:10:47.626 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Le traitement du descripteur de déploiement [C:\Users\DEYA\Desktop\pfe\src\main\webapp\conf\Catalina\localhost\MedicalApp.xml] a pris [1 243] ms
+23-Apr-2026 23:10:47.627 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+23-Apr-2026 23:10:47.641 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1304] millisecondes
